@@ -1,3 +1,11 @@
+minimumReleaseAge: 1440 # 1 day
+trustPolicy: no-downgrade
+ignoreScripts: true
+strictDepBuilds: true
+autoDedupe: true
+strictPeerDependencies: true
+lockfile:
+  includeResolutionSettings: true
 allowBuilds:
   '@parcel/watcher': false
   esbuild: false
